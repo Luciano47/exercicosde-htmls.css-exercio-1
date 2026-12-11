@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 1 de HTML e CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Exercício 1 de HTML e CSS</h1>
+    <p>Primeiros passos: títulos, parágrafos, listas, tabela e formulário.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>O que estou estudando</h2>
+      <p>HTML monta a estrutura da página e o CSS cuida do visual:
+         cores, tamanhos, espaçamentos e alinhamento.</p>
+      <ul>
+        <li>Títulos e parágrafos</li>
+        <li>Listas ordenadas e não ordenadas</li>
+        <li>Tabelas</li>
+        <li>Formulários</li>
+        <li>Links e imagens</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Plano de estudos da semana</h2>
+      <table>
+        <thead>
+          <tr><th>Dia</th><th>Tema</th><th>Tempo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Segunda</td><td>HTML: estrutura</td><td>1h</td></tr>
+          <tr><td>Terça</td><td>CSS: cores e fontes</td><td>1h</td></tr>
+          <tr><td>Quarta</td><td>Listas e tabelas</td><td>1h</td></tr>
+          <tr><td>Quinta</td><td>Formulários</td><td>1h</td></tr>
+          <tr><td>Sexta</td><td>Projeto: minha primeira página</td><td>2h</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Deixe seu contato</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4"
+                  placeholder="Escreva sua mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Exercício feito por Luciano Alves Bucci.</p>
+  </footer>
+</body>
+</html>
